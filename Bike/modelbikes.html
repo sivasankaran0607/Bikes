@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bike Showcase</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    nav {
+      background: #111;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover {
+      color: #ff6600;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1605557620926-3d3a3c6d5327') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+    header p {
+      font-size: 1.2em;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      margin: 20px;
+      width: 300px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card h2 {
+      margin: 15px;
+      font-size: 1.5em;
+      color: #222;
+    }
+    .card p {
+      margin: 0 15px 15px;
+      color: #666;
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    footer a {
+      color: #ff6600;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#models">Models</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Latest Bike Models</h1>
+    <p>Speed, Style, and Innovation</p>
+  </header>
+
+  <section id="models" class="container">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617814079464-3a2b6a5c8f1a" alt="Cruiser Bike">
+      <h2>Cruiser Bike</h2>
+      <p>Comfortable ride with stylish design for long journeys.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1620207418302-439c0b6a6d1a" alt="Adventure Bike">
+      <h2>Adventure Bike</h2>
+      <p>Perfect for off-road adventures and rugged terrains.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1595433707802-6b1c3a5c9f1d" alt="Electric Bike">
+      <h2>Electric Bike</h2>
+      <p>Eco-friendly bike with modern electric technology.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1605557620926-3d3a3c6d5327" alt="Sport Bike">
+      <h2>Sport Bike</h2>
+      <p>High performance bike built for speed and agility.</p>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>&copy; 2026 Bike Showcase | Designed for Presentation</p>
+    <p>Contact: <a href="mailto:info@bikeshowcase.com">info@bikeshowcase.com</a></p>
+  </footer>
+</body>
+</html>
